@@ -78,6 +78,3 @@ Upon completion of this course, a student should be able to:
 * **Canvas & UNCG Email:** Course materials, announcements, and grades are managed via Canvas (report missing or misreported grades within one week of posting). Official email communication uses UNCG email addresses.
 * **Classroom & Attendance:** Regular attendance is expected; cell phones and other electronic devices should be turned off prior to class, eating and drinking are not permitted, and classroom recording requires prior written consent (unless accommodated through OARS).
 * **Repository Scope:** This repository organizes course syllabi and reference materials for **CSC 350 (Spring 2025)**. Graded coursework and solutions are not submitted or hosted here.
-```[cite: 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
-
-<FollowUp label="Want me to add a directory tree or quick-links section for your repo folders?" query="Add a repository directory structure and quick links section to the CSC 350 README.md."/>
